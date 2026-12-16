@@ -1,0 +1,5 @@
+#pragma once
+
+namespace tieranns {
+inline constexpr char pq_trainer[] = R"python(@PQ_TRAINER@)python";
+}  // namespace tieranns

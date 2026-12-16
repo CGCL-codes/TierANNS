@@ -1,0 +1,15 @@
+/build*/
+/data/
+/index*/
+/results/
+__pycache__/
+*.pyc
+*.bin
+*.fbin
+*.i8bin
+*.u8bin
+*.ibin
+*.csv
+*.log
+.venv/
+*.codebook
